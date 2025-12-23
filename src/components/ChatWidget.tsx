@@ -71,13 +71,13 @@ export default function ChatWidget() {
             {messages.length === 0 && (
               <div className="text-center text-gray-500 mt-8">
                 <div className="text-4xl mb-4">👋</div>
-                <p className="text-sm mb-4">Hello! I'm your Next.js assistant.</p>
+                <p className="text-sm mb-4">Hello! I&apos;m your Next.js assistant.</p>
                 <div className="text-xs space-y-2">
                   <p className="bg-white rounded p-2 border border-gray-200">
-                    Try asking: "What is SSR in Next.js?"
+                    Try asking: &ldquo;What is SSR in Next.js?&rdquo;
                   </p>
                   <p className="bg-white rounded p-2 border border-gray-200">
-                    Or: "How do I create dynamic routes?"
+                    Or: &ldquo;How do I create dynamic routes?&rdquo;
                   </p>
                 </div>
               </div>

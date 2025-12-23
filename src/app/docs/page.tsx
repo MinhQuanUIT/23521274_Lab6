@@ -59,7 +59,7 @@ export default function DocsIndex() {
       {/* Help Section */}
       <div className="mt-16 bg-blue-50 border border-blue-200 rounded-lg p-8 text-center">
         <h2 className="text-2xl font-bold text-gray-900 mb-4">
-          Can't find what you're looking for?
+          Can&apos;t find what you&apos;re looking for?
         </h2>
         <p className="text-gray-600 mb-6">
           Try asking our AI assistant for help. It can search through all documentation

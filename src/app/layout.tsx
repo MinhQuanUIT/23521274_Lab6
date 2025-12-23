@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
+import Link from 'next/link'
 import './globals.css'
 import ChatWidget from '@/components/ChatWidget'
 
@@ -32,12 +33,12 @@ export default function RootLayout({
                   </h1>
                 </div>
                 <nav className="hidden md:flex space-x-6">
-                  <a href="/" className="text-gray-700 hover:text-blue-600 transition">
+                  <Link href="/" className="text-gray-700 hover:text-blue-600 transition">
                     Home
-                  </a>
-                  <a href="/docs" className="text-gray-700 hover:text-blue-600 transition">
+                  </Link>
+                  <Link href="/docs" className="text-gray-700 hover:text-blue-600 transition">
                     Documentation
-                  </a>
+                  </Link>
                 </nav>
               </div>
             </div>

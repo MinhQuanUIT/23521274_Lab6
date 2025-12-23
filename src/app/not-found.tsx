@@ -8,7 +8,7 @@ export default function NotFound() {
         Page Not Found
       </h2>
       <p className="text-gray-600 mb-8">
-        The documentation page you're looking for doesn't exist.
+        The documentation page you&apos;re looking for doesn&apos;t exist.
       </p>
       <div className="flex gap-4 justify-center">
         <Link href="/docs" className="btn-primary">
